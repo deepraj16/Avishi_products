@@ -27,7 +27,6 @@ def load_data():
         try:
             # Load Chroma vectorstore
             vectorstore = Chroma(
-                persist_directory=vectorstore_dir,
                 embedding_function=embeddings
             )
             
@@ -87,3 +86,4 @@ def load_data():
     print("✅ Chroma vectorstore cached for faster loading")
     
     return vectorstore, products_data, faq_data
+
