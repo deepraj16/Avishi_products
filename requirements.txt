@@ -1,0 +1,6 @@
+streamlit==1.47.0
+langchain==0.3.26
+langchain-community==0.3.26
+langchain-mistralai==0.2.10
+chromadb==1.0.15
+mistralai==1.9.1

@@ -1,0 +1,555 @@
+[
+    {
+        "Product Name": "Avishi Calf Starter",
+        "Animal / Species": "Cattle",
+        "Growth Stage / Use Case": "Calves (newborn to 3 months)",
+        "Dosage / Application Rate": "5 ml/day up to 1 month; 10 ml/day twice a week up to 3 months",
+        "Composition (Key Nutrients)": "Calcium, Phosphorus, Copper, Zinc, Iron, Manganese, Iodine, Vitamins A, B, D3, Protein"
+    },
+    {
+        "Product Name": "Avishi Breed",
+        "Animal / Species": "Cattle",
+        "Growth Stage / Use Case": "Reproductive phase (before/after breeding & late pregnancy)",
+        "Dosage / Application Rate": "10 ml/day; 15 days before breeding, 1st month after, and last month of pregnancy",
+        "Composition (Key Nutrients)": "Ca, P, Zn, Mn, Cu, Cr (organic), Vitamins A, D3, E, Herbal extracts, Protein"
+    },
+    {
+        "Product Name": "Avishi CalB",
+        "Animal / Species": "Cattle",
+        "Growth Stage / Use Case": "Bone health; lactation; growth; bulls",
+        "Dosage / Application Rate": "Calves 5 ml twice/week; Cows (lactation) 15 ml/day; Dry cows 10 ml thrice/week; Bulls 20 ml thrice/week",
+        "Composition (Key Nutrients)": "Synergistic Calcium–Boron complex (bioavailable)"
+    },
+    {
+        "Product Name": "Avishi Deliver",
+        "Animal / Species": "Cattle",
+        "Growth Stage / Use Case": "Pre-calving",
+        "Dosage / Application Rate": "25 ml/day for 20 days before calving",
+        "Composition (Key Nutrients)": "Ca, P, Mg, K, Vitamin D3, Protein"
+    },
+    {
+        "Product Name": "Avishi Max",
+        "Animal / Species": "Cattle",
+        "Growth Stage / Use Case": "Lactation support",
+        "Dosage / Application Rate": "10 ml/day throughout lactation",
+        "Composition (Key Nutrients)": "Ca, P, Mg, Zn, Cu, Fe, Co, I (organic), Vitamin D3, Herbal extract, Protein"
+    },
+    {
+        "Product Name": "Avishi Hifert",
+        "Animal / Species": "Cattle",
+        "Growth Stage / Use Case": "Heifer fertility program",
+        "Dosage / Application Rate": "2 ml/50 kg body weight, 7 days/month from 3 months age to 1st breeding",
+        "Composition (Key Nutrients)": "Ca, P, Zn, Mn, Cu, Protein"
+    },
+    {
+        "Product Name": "Avishi Proseed",
+        "Animal / Species": "Cattle",
+        "Growth Stage / Use Case": "Breeding bulls",
+        "Dosage / Application Rate": "25 ml/animal on alternate days",
+        "Composition (Key Nutrients)": "Ca, P, Zn, K, Mg, Mn, Cu, Ashwagandha extract, Protein"
+    },
+    {
+        "Product Name": "Avishi Immune",
+        "Animal / Species": "Cattle",
+        "Growth Stage / Use Case": "Immunity & stress periods",
+        "Dosage / Application Rate": "Calves: 5 ml twice/week; Cows: 10 ml thrice/week; Stress: 25 ml/day for 10–15 days",
+        "Composition (Key Nutrients)": "Zn, Se (bioavailable), Vitamin C, Protein"
+    },
+    {
+        "Product Name": "Avishi Emerge",
+        "Animal / Species": "Cattle",
+        "Growth Stage / Use Case": "Around calving (milk fever risk management)",
+        "Dosage / Application Rate": "1st dose 300 ml 6–12 hr before calving; 2nd dose 300 ml 6–12 hr after calving",
+        "Composition (Key Nutrients)": "Calcium–Boron complex (organic acids & salts)"
+    },
+    {
+        "Product Name": "Avishi HB Plus",
+        "Animal / Species": "Cattle",
+        "Growth Stage / Use Case": "Iron & blood health",
+        "Dosage / Application Rate": "Maintenance: 20 ml thrice/week; Deficiency: 20 ml/day for 10–12 days",
+        "Composition (Key Nutrients)": "Iron, Copper, Cobalt, Calcium (organic), Folic acid, Vitamins B12, D3"
+    },
+    {
+        "Product Name": "Avishi Flora",
+        "Animal / Species": "Cattle",
+        "Growth Stage / Use Case": "Digestion & appetite",
+        "Dosage / Application Rate": "Calves: 5 ml weekly; 10 ml/day ×10 days if poor appetite. Cows: 10 ml weekly; 25 ml/day ×10 days if poor appetite",
+        "Composition (Key Nutrients)": "Organic acids, Prebiotics"
+    },
+    {
+        "Product Name": "Avishi Calphos",
+        "Animal / Species": "Cattle",
+        "Growth Stage / Use Case": "Ca–P supplementation",
+        "Dosage / Application Rate": "Pregnancy: 25 ml/day (last 2 months); Lactation: 25 ml thrice/week",
+        "Composition (Key Nutrients)": "Bioavailable Calcium & Phosphorus"
+    },
+    {
+        "Product Name": "Avishi Calmer",
+        "Animal / Species": "Cattle",
+        "Growth Stage / Use Case": "Anti-stress & calming",
+        "Dosage / Application Rate": "Regular: 10 ml twice/week; Stress: 10 ml/day ×10–12 days; Lactation: 25 ml twice/week",
+        "Composition (Key Nutrients)": "Calcium–Magnesium complex, Organic acids, Protein"
+    },
+    {
+        "Product Name": "Avishi Uderwise",
+        "Animal / Species": "Cattle",
+        "Growth Stage / Use Case": "Udder health & mastitis support",
+        "Dosage / Application Rate": "10 ml/day (15 days before & after calving); 10 ml twice/week during lactation",
+        "Composition (Key Nutrients)": "Chromium, Zinc, Selenium (organic), Vitamins A, B12, C, D3, E, Biotin, Protein"
+    },
+    {
+        "Product Name": "Avishi Clawell",
+        "Animal / Species": "Cattle",
+        "Growth Stage / Use Case": "Hoof/claw health",
+        "Dosage / Application Rate": "Preventive: 15 ml thrice/week; Treatment: 30 ml/day ×10–15 days",
+        "Composition (Key Nutrients)": "Zn–Cu–Mn complex (protein-coated organic acids)"
+    },
+    {
+        "Product Name": "Avishi CalMag",
+        "Animal / Species": "Cattle",
+        "Growth Stage / Use Case": "Grass tetany & calming",
+        "Dosage / Application Rate": "Regular: 10 ml twice/week; Lactation: 25 ml twice/week",
+        "Composition (Key Nutrients)": "Magnesium–Calcium complex (protein-coated organic acids)"
+    },
+    {
+        "Product Name": "Avishi Lumpsum",
+        "Animal / Species": "Cattle",
+        "Growth Stage / Use Case": "LSD preventive/support",
+        "Dosage / Application Rate": "Preventive: 15 ml twice/week; Treatment: 30 ml/day",
+        "Composition (Key Nutrients)": "Zn, Mn, Cu, Co, Se (organic), Vitamins E, C, Protein"
+    },
+    {
+        "Product Name": "Avishi Derma",
+        "Animal / Species": "Cattle",
+        "Growth Stage / Use Case": "Skin & coat health",
+        "Dosage / Application Rate": "Preventive: 15 ml twice/week; Treatment: 30 ml/day",
+        "Composition (Key Nutrients)": "Zn, Mn, Cu, Fe, Co, Se (organic), Vitamins A, B12, C, D3, E, Biotin, Protein"
+    },
+    {
+        "Product Name": "Avishi Active Zinc",
+        "Animal / Species": "Cattle",
+        "Growth Stage / Use Case": "Zinc supplementation",
+        "Dosage / Application Rate": "10 ml twice/week; or 10 ml/day ×10–12 days for deficiency",
+        "Composition (Key Nutrients)": "Organic Zinc (high bioavailability), Protein"
+    },
+    {
+        "Product Name": "Avishi Goat/Sheep Starter",
+        "Animal / Species": "Goat/Sheep",
+        "Growth Stage / Use Case": "Newborn to 3 months",
+        "Dosage / Application Rate": "3 ml/day ×10 days; Maintenance 5 ml thrice/week up to 3 months",
+        "Composition (Key Nutrients)": "Ca, P, Cu, Zn, Fe, Mn (bioavailable), Vitamins B, D3, Protein"
+    },
+    {
+        "Product Name": "Avishi Goat/Sheep Deliver",
+        "Animal / Species": "Goat/Sheep",
+        "Growth Stage / Use Case": "Pre-kidding/Pre-lambing",
+        "Dosage / Application Rate": "10 ml/day ×20 days before kidding/lambing",
+        "Composition (Key Nutrients)": "Ca, P, Mg, K, Vitamin D3, Protein"
+    },
+    {
+        "Product Name": "Avishi Goat/Sheep Breed",
+        "Animal / Species": "Goat/Sheep",
+        "Growth Stage / Use Case": "Breeding females",
+        "Dosage / Application Rate": "5 ml/day; 15 days before breeding, 1st month after, and last month pregnancy",
+        "Composition (Key Nutrients)": "Ca, P, Cu, Zn, Mn, Protein"
+    },
+    {
+        "Product Name": "Avishi Goat/Sheep Max",
+        "Animal / Species": "Goat/Sheep",
+        "Growth Stage / Use Case": "Lactation support",
+        "Dosage / Application Rate": "5 ml/day throughout lactation",
+        "Composition (Key Nutrients)": "Mg, Zn, Cu, Ca, P, Fe (bioavailable), Asparagus extract, Protein"
+    },
+    {
+        "Product Name": "Avishi Goat/Sheep Proseed",
+        "Animal / Species": "Goat/Sheep",
+        "Growth Stage / Use Case": "Breeding males",
+        "Dosage / Application Rate": "15 ml on alternate days",
+        "Composition (Key Nutrients)": "Ca, P, Zn, K, Mg, Mn, Cu, Ashwagandha extract, Protein"
+    },
+    {
+        "Product Name": "Avishi Goat/Sheep Immune",
+        "Animal / Species": "Goat/Sheep",
+        "Growth Stage / Use Case": "Immunity & stress",
+        "Dosage / Application Rate": "Baby: 3 ml twice/week; Adult: 5 ml thrice/week; Stress: 5–10 ml/day ×8–15 days",
+        "Composition (Key Nutrients)": "Zn, Se (bioavailable), Vitamin C, Protein"
+    },
+    {
+        "Product Name": "Avishi Goat/Sheep Calphos",
+        "Animal / Species": "Goat/Sheep",
+        "Growth Stage / Use Case": "Ca–P supplementation",
+        "Dosage / Application Rate": "Pregnancy: 10 ml/day (last 2 months); Lactation: 10 ml thrice/week",
+        "Composition (Key Nutrients)": "Bioavailable Calcium & Phosphorus"
+    },
+    {
+        "Product Name": "Avishi Goat/Sheep CalB",
+        "Animal / Species": "Goat/Sheep",
+        "Growth Stage / Use Case": "Bone & shell strength",
+        "Dosage / Application Rate": "Baby: 3 ml thrice/week; Adult: 5 ml/day (lactation) or 5 ml thrice/week (dry/male)",
+        "Composition (Key Nutrients)": "11% Calcium–Boron complex (organic acids & salts)"
+    },
+    {
+        "Product Name": "Avishi Goat/Sheep Calmer",
+        "Animal / Species": "Goat/Sheep",
+        "Growth Stage / Use Case": "Anti-stress & calming",
+        "Dosage / Application Rate": "Regular: 5 ml twice/week; Stress: 5 ml/day ×10–12 days; Lactation: 10 ml twice/week",
+        "Composition (Key Nutrients)": "Calcium–Magnesium complex, Protein"
+    },
+    {
+        "Product Name": "Avishi Goat/Sheep Clawell",
+        "Animal / Species": "Goat/Sheep",
+        "Growth Stage / Use Case": "Hoof/claw health",
+        "Dosage / Application Rate": "Preventive: 5 ml twice/week; Treatment: 10 ml/day ×10–15 days",
+        "Composition (Key Nutrients)": "Zn–Cu–Mn complex (protein-coated organic acids)"
+    },
+    {
+        "Product Name": "Avishi Goat/Sheep Uderwise",
+        "Animal / Species": "Goat/Sheep",
+        "Growth Stage / Use Case": "Udder health",
+        "Dosage / Application Rate": "5 ml/day (15 days before & after kidding/lambing); Maintenance 5 ml twice/week",
+        "Composition (Key Nutrients)": "Ca, P, Cu, Zn, Se (bioavailable), Vitamins A, E, Protein"
+    },
+    {
+        "Product Name": "Avishi Grow",
+        "Animal / Species": "Poultry",
+        "Growth Stage / Use Case": "Chicks/Growers/Layers",
+        "Dosage / Application Rate": "10–30 ml/100 birds (age dependent)",
+        "Composition (Key Nutrients)": "Hydrolyzed proteins, Bioavailable Calcium"
+    },
+    {
+        "Product Name": "Avishi Plump",
+        "Animal / Species": "Poultry",
+        "Growth Stage / Use Case": "Broilers (bone strength/leg issues)",
+        "Dosage / Application Rate": "15 ml/100 birds thrice/week; 7–10 days if deformities",
+        "Composition (Key Nutrients)": "Ca, P, Mg, Boron, Vitamin D3, Protein"
+    },
+    {
+        "Product Name": "Avishi Prebio (Poultry)",
+        "Animal / Species": "Poultry",
+        "Growth Stage / Use Case": "Gut health & appetite",
+        "Dosage / Application Rate": "5–15 ml/100 birds once–twice/week",
+        "Composition (Key Nutrients)": "11% Calcium complex (organic acids & salts)"
+    },
+    {
+        "Product Name": "Avishi Eggon",
+        "Animal / Species": "Poultry",
+        "Growth Stage / Use Case": "Layers (eggshell quality)",
+        "Dosage / Application Rate": "1 ml/10 birds every alternate day; corrective: daily ×15–18 days",
+        "Composition (Key Nutrients)": "Ca, P, Mg, Boron (bioavailable), Vitamin D3, Protein"
+    },
+    {
+        "Product Name": "Avishi CalB (Poultry)",
+        "Animal / Species": "Poultry",
+        "Growth Stage / Use Case": "Bone & shell strength",
+        "Dosage / Application Rate": "Layers: 15 ml/100 birds; Broilers: 10 ml/100 birds; Chicks: 5 ml/100 birds thrice/week",
+        "Composition (Key Nutrients)": "11% Calcium–Boron complex"
+    },
+    {
+        "Product Name": "Avishi Immune (Poultry)",
+        "Animal / Species": "Poultry",
+        "Growth Stage / Use Case": "Immunity (program days)",
+        "Dosage / Application Rate": "10 ml/100 birds on specified program days",
+        "Composition (Key Nutrients)": "Zn, Se (organic), Vitamins C & E, Protein"
+    },
+    {
+        "Product Name": "Avishi Multy",
+        "Animal / Species": "Poultry",
+        "Growth Stage / Use Case": "Performance & feathering",
+        "Dosage / Application Rate": "Layers: 15 ml/100 birds thrice/week; Broilers: 12 ml/100 birds thrice/week",
+        "Composition (Key Nutrients)": "Mn, Zn, Cu, Fe (bioavailable), Asparagus extract, Protein"
+    },
+    {
+        "Product Name": "Avishi Active Iron (Poultry)",
+        "Animal / Species": "Poultry",
+        "Growth Stage / Use Case": "Iron support",
+        "Dosage / Application Rate": "10–20 ml/100 birds twice/week",
+        "Composition (Key Nutrients)": "Iron (bioavailable), Protein"
+    },
+    {
+        "Product Name": "Avishi Promax (Ducks)",
+        "Animal / Species": "Ducks",
+        "Growth Stage / Use Case": "Growth & performance",
+        "Dosage / Application Rate": "2 ml/10 ducklings; 4 ml/10 adults",
+        "Composition (Key Nutrients)": "Mn, Zn, Cu, Fe (bioavailable), Asparagus extract, Protein"
+    },
+    {
+        "Product Name": "Avishi Ducky",
+        "Animal / Species": "Ducks",
+        "Growth Stage / Use Case": "Layer ducks (eggshell quality)",
+        "Dosage / Application Rate": "2 ml/10 ducks on alternate days",
+        "Composition (Key Nutrients)": "Ca, P, Mg, Boron (bioavailable), Vitamin D3, Protein"
+    },
+    {
+        "Product Name": "Avishi Pep",
+        "Animal / Species": "Dogs/Cats",
+        "Growth Stage / Use Case": "Growth & appetite",
+        "Dosage / Application Rate": "Dog 0.5 ml/kg; Cat 0.25 ml/kg twice/week",
+        "Composition (Key Nutrients)": "Hydrolyzed proteins, Bioavailable Calcium"
+    },
+    {
+        "Product Name": "Avishi Propet",
+        "Animal / Species": "Dogs/Cats",
+        "Growth Stage / Use Case": "Mineral & vitamin support",
+        "Dosage / Application Rate": "Adult dog 0.5 ml/kg; Pup/Cat 0.25 ml/kg",
+        "Composition (Key Nutrients)": "Ca, P, K, Mg (bioavailable), Vitamins D3 & B12, Protein"
+    },
+    {
+        "Product Name": "Avishi Immune (Pets)",
+        "Animal / Species": "Dogs/Cats",
+        "Growth Stage / Use Case": "Immunity & stress",
+        "Dosage / Application Rate": "Adult dog 0.5 ml/kg; Pup/Cat 0.25 ml/kg",
+        "Composition (Key Nutrients)": "Zn, Se (bioavailable), Protein"
+    },
+    {
+        "Product Name": "Avishi Calmer (Pets)",
+        "Animal / Species": "Dogs/Cats",
+        "Growth Stage / Use Case": "Anti-stress & calming",
+        "Dosage / Application Rate": "0.25 ml/kg weekly; Stress: 0.5 ml/kg",
+        "Composition (Key Nutrients)": "Calcium–Magnesium complex, Protein"
+    },
+    {
+        "Product Name": "Avishi CalB (Pets)",
+        "Animal / Species": "Dogs/Cats",
+        "Growth Stage / Use Case": "Bone & teeth strength",
+        "Dosage / Application Rate": "Dogs 0.5 ml/kg/day; Cats/Pups 0.25 ml/kg/day",
+        "Composition (Key Nutrients)": "Calcium–Boron complex"
+    },
+    {
+        "Product Name": "Avishi Breed (Lady Dogs)",
+        "Animal / Species": "Dogs",
+        "Growth Stage / Use Case": "Female dogs (gestation)",
+        "Dosage / Application Rate": "3 ml/day after mating till delivery",
+        "Composition (Key Nutrients)": "Ca, P, Zn, Mn, Cu, Cr (organic), Vitamins A, D3, E, Protein"
+    },
+    {
+        "Product Name": "Avishi Deliver (Lady Dogs)",
+        "Animal / Species": "Dogs",
+        "Growth Stage / Use Case": "Pregnancy support",
+        "Dosage / Application Rate": "10 ml/day; 10 days before & after delivery",
+        "Composition (Key Nutrients)": "Ca, P, Mg, K, Vitamin D3, Protein"
+    },
+    {
+        "Product Name": "Avishi Proseed (Stud Dogs)",
+        "Animal / Species": "Dogs",
+        "Growth Stage / Use Case": "Male dogs (breeding)",
+        "Dosage / Application Rate": "10 ml/day during breeding period",
+        "Composition (Key Nutrients)": "Ca, P, Zn, K, Mg, Mn, Cu, Ashwagandha extract, Protein"
+    },
+    {
+        "Product Name": "Avishi Prebio (Pets)",
+        "Animal / Species": "Dogs/Cats",
+        "Growth Stage / Use Case": "Gut health & appetite",
+        "Dosage / Application Rate": "Dog 0.5 ml/kg; Cat 0.25 ml/kg",
+        "Composition (Key Nutrients)": "11% Calcium complex (organic acids & salts)"
+    },
+    {
+        "Product Name": "Avishi Birdy Jr",
+        "Animal / Species": "Pet Birds",
+        "Growth Stage / Use Case": "Young birds",
+        "Dosage / Application Rate": "1 ml/L drinking water weekly (≈20 birds)",
+        "Composition (Key Nutrients)": "Hydrolyzed proteins, Organic acids"
+    },
+    {
+        "Product Name": "Avishi Birdy",
+        "Animal / Species": "Pet Birds",
+        "Growth Stage / Use Case": "Adult birds (general health)",
+        "Dosage / Application Rate": "Junior: 0.5 ml/L weekly; Adults: 2 ml/L weekly",
+        "Composition (Key Nutrients)": "Zn, Mg, Ca, P, Fe, K, Mn, Cu (bioavailable), Protein"
+    },
+    {
+        "Product Name": "Avishi Eggy",
+        "Animal / Species": "Pet Birds",
+        "Growth Stage / Use Case": "Egg-laying birds (eggshell quality)",
+        "Dosage / Application Rate": "3 drops/100 g body weight on alternate days",
+        "Composition (Key Nutrients)": "Ca, P, Mg, Boron (bioavailable), Vitamin D3, Protein"
+    },
+    {
+        "Product Name": "Avishi Dovex",
+        "Animal / Species": "Pigeons",
+        "Growth Stage / Use Case": "Adult pigeons (performance)",
+        "Dosage / Application Rate": "2 ml thrice/week (dose for 10 birds)",
+        "Composition (Key Nutrients)": "Zn, Mg, Fe, K, Mn, Cu (bioavailable), Protein"
+    },
+    {
+        "Product Name": "Avishi PhosCal",
+        "Animal / Species": "Pigeons",
+        "Growth Stage / Use Case": "Bone & shell strength",
+        "Dosage / Application Rate": "Junior 1 ml; Adult 2 ml thrice/week",
+        "Composition (Key Nutrients)": "Calcium, Phosphorus (bioavailable), Vitamin D3"
+    },
+    {
+        "Product Name": "Avishi Proty",
+        "Animal / Species": "Pigeons",
+        "Growth Stage / Use Case": "Junior pigeons (protein support)",
+        "Dosage / Application Rate": "1 ml twice/week (dose for 10 birds)",
+        "Composition (Key Nutrients)": "Hydrolyzed proteins, Organic acids"
+    },
+    {
+        "Product Name": "Avishi Rocky",
+        "Animal / Species": "Pigeons",
+        "Growth Stage / Use Case": "Breeding hens (eggshell quality)",
+        "Dosage / Application Rate": "1.5 ml/10 birds on alternate days",
+        "Composition (Key Nutrients)": "Ca, P, Mg, Boron (bioavailable), Vitamin D3, Protein"
+    },
+    {
+        "Product Name": "Avishi Immune (Pigeons)",
+        "Animal / Species": "Pigeons",
+        "Growth Stage / Use Case": "Immunity & stress",
+        "Dosage / Application Rate": "Junior 2 ml; Adult 4 ml thrice/week",
+        "Composition (Key Nutrients)": "Zn, Se (bioavailable), Vitamin C, Protein"
+    },
+    {
+        "Product Name": "Avishi Shield",
+        "Animal / Species": "Turtles",
+        "Growth Stage / Use Case": "Mineral & shell support",
+        "Dosage / Application Rate": "1 ml/L water",
+        "Composition (Key Nutrients)": "Ca, P, Mg (organic), Vitamin D3, Protein"
+    },
+    {
+        "Product Name": "Avishi Petset",
+        "Animal / Species": "Small Pets (Rabbits/Guinea Pigs/Hamsters)",
+        "Growth Stage / Use Case": "Growth & maintenance",
+        "Dosage / Application Rate": "0.25 ml/kg daily ×10 days/month",
+        "Composition (Key Nutrients)": "Ca, P, K, Mg (bioavailable), Vitamins D3 & B12, Protein"
+    },
+    {
+        "Product Name": "Avishi Nutra",
+        "Animal / Species": "Aquarium Plants",
+        "Growth Stage / Use Case": "Plant nutrition",
+        "Dosage / Application Rate": "5 ml/250 L once–twice/week",
+        "Composition (Key Nutrients)": "N, P, K, Mn, B, Cu, Fe, Zn, Mg, Ca (bioavailable), Organic carbon"
+    },
+    {
+        "Product Name": "Avishi Start (Camels)",
+        "Animal / Species": "Camels",
+        "Growth Stage / Use Case": "Camel calves (starter)",
+        "Dosage / Application Rate": "25 ml twice/week up to 6 months",
+        "Composition (Key Nutrients)": "Mg–Ca complex (protein-coated), Vitamin B12"
+    },
+    {
+        "Product Name": "Avishi Ira",
+        "Animal / Species": "Horses",
+        "Growth Stage / Use Case": "Foals & adults (blood/iron)",
+        "Dosage / Application Rate": "Foal: 10–15 ml/day; Adult: 25–40 ml/day",
+        "Composition (Key Nutrients)": "Iron, Copper, Cobalt (organic), Protein"
+    },
+    {
+        "Product Name": "Avishi Stallion",
+        "Animal / Species": "Horses",
+        "Growth Stage / Use Case": "Adults (mineral performance)",
+        "Dosage / Application Rate": "10 ml/day (alternate days >2 yrs); or 15 days/month for 1–2 yrs",
+        "Composition (Key Nutrients)": "Ca, P, Cu, Zn, K, Mg, Mn, Fe (bioavailable), Protein"
+    },
+    {
+        "Product Name": "Avishi Boom",
+        "Animal / Species": "Horses",
+        "Growth Stage / Use Case": "Foals (growth)",
+        "Dosage / Application Rate": "5 ml/day ×15 days/month",
+        "Composition (Key Nutrients)": "Ca, P, Cu, Zn (bioavailable), Protein"
+    },
+    {
+        "Product Name": "Avishi CalB (Equines)",
+        "Animal / Species": "Horses",
+        "Growth Stage / Use Case": "Bone strength",
+        "Dosage / Application Rate": "Foals 5 ml thrice/week; Adults 10 ml thrice/week",
+        "Composition (Key Nutrients)": "Calcium–Boron complex"
+    },
+    {
+        "Product Name": "Avishi Proseed (Studs)",
+        "Animal / Species": "Horses",
+        "Growth Stage / Use Case": "Stallions (breeding)",
+        "Dosage / Application Rate": "25 ml on alternate days during breeding",
+        "Composition (Key Nutrients)": "Ca, P, Zn, K, Mg, Mn, Cu, Ashwagandha extract, Protein"
+    },
+    {
+        "Product Name": "Avishi Calmer (Equines)",
+        "Animal / Species": "Horses",
+        "Growth Stage / Use Case": "Anti-stress & events",
+        "Dosage / Application Rate": "25 ml twice/week; also 25 ml before/after events",
+        "Composition (Key Nutrients)": "Calcium–Magnesium complex (organic acids), Protein"
+    },
+    {
+        "Product Name": "Avishi Prebio (Equines)",
+        "Animal / Species": "Horses",
+        "Growth Stage / Use Case": "Gut health",
+        "Dosage / Application Rate": "Foals 5 ml weekly; Adults 10 ml twice/week",
+        "Composition (Key Nutrients)": "11% Calcium complex (organic acids & salts)"
+    },
+    {
+        "Product Name": "Avishi Immune (Equines)",
+        "Animal / Species": "Horses",
+        "Growth Stage / Use Case": "Immunity & recovery",
+        "Dosage / Application Rate": "Foals 5–10 ml; Adults 10–25 ml (as per condition)",
+        "Composition (Key Nutrients)": "Zn, Se (bioavailable), Vitamin C, Protein"
+    },
+    {
+        "Product Name": "Avishi Prebio (Piggery)",
+        "Animal / Species": "Pigs",
+        "Growth Stage / Use Case": "Gut health & appetite",
+        "Dosage / Application Rate": "Maintenance 5 ml twice/week; 10 ml/day ×10 days for appetite loss",
+        "Composition (Key Nutrients)": "11% Calcium complex (organic acids & protein)"
+    },
+    {
+        "Product Name": "Avishi Calphos (Piggery)",
+        "Animal / Species": "Pigs",
+        "Growth Stage / Use Case": "Ca–P supplementation",
+        "Dosage / Application Rate": "10 ml/day",
+        "Composition (Key Nutrients)": "Bioavailable Calcium & Phosphorus"
+    },
+    {
+        "Product Name": "Avishi Immune (Piggery)",
+        "Animal / Species": "Pigs",
+        "Growth Stage / Use Case": "Immunity & stress",
+        "Dosage / Application Rate": "Piglets: 2–4 ml thrice/week; Adults: 5–15 ml thrice/week or daily ×10 days",
+        "Composition (Key Nutrients)": "Zn, Se (bioavailable), Vitamin C, Protein"
+    },
+    {
+        "Product Name": "Avishi Starter (Piglets)",
+        "Animal / Species": "Pigs",
+        "Growth Stage / Use Case": "Weaned piglets (first 3 months)",
+        "Dosage / Application Rate": "5 ml/week for the first 3 months",
+        "Composition (Key Nutrients)": "Ca, P, Cu, Zn, Fe, Mn (bioavailable), Vitamins B, D3, Protein"
+    },
+    {
+        "Product Name": "Avishi Breed (Sows)",
+        "Animal / Species": "Pigs",
+        "Growth Stage / Use Case": "Sows (breeding & pregnancy)",
+        "Dosage / Application Rate": "5 ml every alternate day (pre-breeding & during pregnancy)",
+        "Composition (Key Nutrients)": "Zn, Mn, Cu (bioavailable), Herbal extracts, Protein"
+    },
+    {
+        "Product Name": "Avishi Ferro",
+        "Animal / Species": "Pigs",
+        "Growth Stage / Use Case": "Piglets (pre-weaning iron)",
+        "Dosage / Application Rate": "5 ml twice/week up to 5 months",
+        "Composition (Key Nutrients)": "Iron (bioavailable), Protein"
+    },
+    {
+        "Product Name": "Avishi Promix",
+        "Animal / Species": "Pigs",
+        "Growth Stage / Use Case": "Mineral/vitamin blend",
+        "Dosage / Application Rate": "Junior: 5 ml thrice/week; Adult: 10 ml thrice/week",
+        "Composition (Key Nutrients)": "Ca, P, Zn, Cu, Fe, Mn (bioavailable), Protein"
+    },
+    {
+        "Product Name": "Avishi CalB (Piggery)",
+        "Animal / Species": "Pigs",
+        "Growth Stage / Use Case": "Bone strength",
+        "Dosage / Application Rate": "Junior 5 ml thrice/week; Adult 10 ml thrice/week",
+        "Composition (Key Nutrients)": "11% Calcium–Boron complex"
+    },
+    {
+        "Product Name": "Avishi Clawell (Piggery)",
+        "Animal / Species": "Pigs",
+        "Growth Stage / Use Case": "Hoof/claw health",
+        "Dosage / Application Rate": "Preventive: 10 ml twice/week; Treatment: 20 ml/day ×10–12 days",
+        "Composition (Key Nutrients)": "Zn–Cu–Mn complex (organic acids, protein)"
+    },
+    {
+        "Product Name": "Avishi Calmer (Piggery)",
+        "Animal / Species": "Pigs",
+        "Growth Stage / Use Case": "Anti-stress & calming",
+        "Dosage / Application Rate": "Junior: 5 ml twice/week; Adult: 10 ml twice/week",
+        "Composition (Key Nutrients)": "Calcium–Magnesium complex, Protein"
+    }
+]
